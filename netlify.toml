@@ -1,0 +1,21 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[dev]
+  command = "npm run dev"
+  port = 3000
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[context.production]
+  environment = { VITE_NEIS_API_KEY = "환경 변수에서 설정" }
+
+[context.branch-deploy]
+  environment = { VITE_NEIS_API_KEY = "환경 변수에서 설정" }
+
+[context.deploy-preview]
+  environment = { VITE_NEIS_API_KEY = "환경 변수에서 설정" }

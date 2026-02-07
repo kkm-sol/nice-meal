@@ -1,0 +1,5 @@
+{
+  "name": "우리학교 급식 찾기 (NEIS School Meal Finder)",
+  "description": "NEIS 공공데이터 API를 활용하여 전국 초, 중, 고등학교의 급식 정보를 쉽고 빠르게 조회할 수 있는 웹 애플리케이션입니다.",
+  "requestFramePermissions": []
+}
